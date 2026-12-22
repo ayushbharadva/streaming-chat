@@ -11,3 +11,11 @@ ollama pull qwen3.5:9b
 cp .env.example .env
 uv run step_1_model_memory.py
 ```
+
+## Run step 2
+
+Compares the same question with and without streaming.
+
+```bash
+uv run step_2_streaming.py
+```
